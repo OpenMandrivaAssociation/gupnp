@@ -9,10 +9,10 @@
 Summary:	Object-oriented framework for creating UPnP devices and control points
 Name:		gupnp
 Version:	1.6.10
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Development/Other
-Url:		https://www.gupnp.org/sources/gupnp/
+Url:		https://wiki.gnome.org/Projects/GUPnP
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/gupnp/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	pkgconfig(glib-2.0)
